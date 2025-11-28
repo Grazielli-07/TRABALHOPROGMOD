@@ -1,0 +1,14 @@
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\bin\Debug\net10.0\TrabProgMod2.exe
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\bin\Debug\net10.0\TrabProgMod2.deps.json
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\bin\Debug\net10.0\TrabProgMod2.runtimeconfig.json
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\bin\Debug\net10.0\TrabProgMod2.dll
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\bin\Debug\net10.0\TrabProgMod2.pdb
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.AssemblyInfoInputs.cache
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.AssemblyInfo.cs
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.csproj.CoreCompileInputs.cache
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.dll
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\refint\TrabProgMod2.dll
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.pdb
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\TrabProgMod2.genruntimeconfig.cache
+C:\Users\evera\Downloads\TrabProgMod2 - Copia\TrabProgMod2\obj\Debug\net10.0\ref\TrabProgMod2.dll
